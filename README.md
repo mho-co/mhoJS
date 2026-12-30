@@ -5,7 +5,7 @@
 >
 > **Não use os exemplos de controle em bombas, motores, válvulas ou outras cargas reais.** Alguns têm falhas conhecidas: podem ligar e desligar a saída sem parar, religar cargas sozinhos depois de uma queda de energia ou deixar uma carga ligada quando a comunicação cai.
 >
-> Para um projeto novo, use a [documentação atual do mhoJS](https://docs.mhott.com/docs/iot-devices/system/advanced/mhojs/overview) e os templates do [mhoCODE](https://docs.mhott.com/docs/dev-tools/mhocode). As páginas pedem login.
+> Para um projeto novo, use a [documentação atual do mhoJS](https://docs.mhott.com/docs/iot-devices/system/advanced/mhojs/overview). As páginas pedem login.
 
 > [!WARNING]
 > **Unmaintained repository.** These examples were written for the v1 software of MHO Keeper 3 devices and are kept for reference only. **Do not use the control examples on real pumps, motors, valves or other loads**: some have known faults. For new projects, see the [current mhoJS documentation](https://docs.mhott.com/docs/iot-devices/system/advanced/mhojs/overview) (in Portuguese, login required).
