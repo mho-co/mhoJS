@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Não use este exemplo em equipamento real.** No software v2, `io.do_lastchange` devolve um horário, e não o tempo decorrido: a saída liga e desliga a cada ciclo do programa. Exemplo antigo (v1), sem manutenção: veja a [documentação atual do mhoJS](https://docs.mhott.com/docs/iot-devices/system/advanced/mhojs/overview).
+
 Este arquivo fornece o contexto para criar um script de timer cíclico, temporizador periódico ou pisca-pisca (blinker), implementado em mhoJS.
 
 A funcionalidade principal é controlar uma saída digital (relé, contator) para que ela ligue e desligue de forma repetitiva e automática. O script permite configurar de forma independente o tempo em que a saída permanece ligada (tempo ON) e o tempo em que permanece desligada (tempo OFF), criando um ciclo intermitente com períodos assimétricos.
